@@ -42,7 +42,7 @@ test('drop down', async({page}) => {
   }
   catch
   {
-    console.log("Popup is not displayed");
+    console.log("Popup");
   }
   await page.waitForTimeout(3000);
 })
