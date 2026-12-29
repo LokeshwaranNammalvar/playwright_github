@@ -44,5 +44,5 @@ test('drop down', async({page}) => {
   {
     console.log("Popup");
   }
-  await page.waitForTimeout(3000);
+  await page.waitForTimeout(5000);
 })
