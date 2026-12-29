@@ -14,6 +14,7 @@ test('dragDrop', async({page}) => {
   const destination = page.locator('//div[@id="dropZone"]');
 
   await source.dragTo(destination);
+  console.log("Hello bro....");
 })
 
 test('keyboard', async({page}) => {
