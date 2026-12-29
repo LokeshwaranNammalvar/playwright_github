@@ -44,5 +44,4 @@ test('drop down', async({page}) => {
   {
     console.log("Popup is not showing");
   }
-  await page.waitForTimeout(3000);
 })
